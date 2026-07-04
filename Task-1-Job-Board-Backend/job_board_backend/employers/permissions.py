@@ -1,0 +1,12 @@
+from rest_framework import permissions
+
+class IsEmployer(permissions.BasePermission):
+    """
+    Allows access only to authenticated users who have the Employer role.
+    """
+    def has_permission(self, request, view):
+        return (
+            request.user 
+            and request.user.is_authenticated 
+            and getattr(request.user, 'role', None) == 'EMPLOYER'
+        )
