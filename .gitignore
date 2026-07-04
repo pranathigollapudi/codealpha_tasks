@@ -1,0 +1,55 @@
+# =============================================================================
+# codealpha_tasks — Root Repository .gitignore
+# =============================================================================
+# This file covers repository-wide patterns only (OS files, editor/IDE files,
+# and tool configurations). Project-specific ignores live inside each task
+# subdirectory's own .gitignore.
+# =============================================================================
+
+# ── OS-Generated Files ───────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+[Dd]esktop.ini
+
+# ── Editor / IDE Settings ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.code-workspace
+.history/
+.ionide/
+
+# ── Antigravity / Gemini Workspace ──────────────────────────────────────────
+.Antigravity/
+.agents/
+.gemini/
+/.temp
+
+# ── Misc ────────────────────────────────────────────────────────────────────
+*.log
+*.bak
+*.tmp
+*.temp
+*.orig

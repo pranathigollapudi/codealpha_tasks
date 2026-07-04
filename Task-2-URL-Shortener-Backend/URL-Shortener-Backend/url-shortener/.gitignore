@@ -1,0 +1,65 @@
+# =============================================================================
+# Task 2 — URL Shortener Backend (Express.js + SQLite)
+# =============================================================================
+# Production-quality .gitignore tailored for this Node.js/Express project.
+# Preserves: source code, package.json, package-lock.json, README,
+#            folder structure, and all config needed to clone-and-run.
+# =============================================================================
+
+# ── Dependencies ────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Environment Variables / Secrets ─────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── SQLite Database (auto-created on first startup) ─────────────────────────
+# The db/ directory holds the runtime SQLite database (urls.db).
+# It is auto-generated when the server starts, so it should not be committed.
+# WAL and journal files are also excluded.
+db/*.db
+db/*.db-journal
+db/*.db-wal
+*.sqlite
+*.sqlite3
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+logs/
+
+# ── Runtime / Diagnostic Reports ───────────────────────────────────────────
+pids/
+*.pid
+*.seed
+*.pid.lock
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# ── Coverage / Testing ─────────────────────────────────────────────────────
+coverage/
+*.lcov
+.nyc_output/
+lib-cov/
+
+# ── Build Output ────────────────────────────────────────────────────────────
+dist/
+build/
+out/
+
+# ── TypeScript Cache ───────────────────────────────────────────────────────
+*.tsbuildinfo
+
+# ── Optional Caches ────────────────────────────────────────────────────────
+.npm/
+.eslintcache
+.node_repl_history
+.yarn-integrity
+
+# ── Misc ────────────────────────────────────────────────────────────────────
+*.tgz
+.env.test.local
